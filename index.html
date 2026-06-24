@@ -1,0 +1,222 @@
+<!-- <-- !<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner?</title>
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <nav id="navbar" class="sticky-top navbar navbar-expand-lg bg-body-tertiary ">
+        <div class="container">
+            <a href="#">
+                <div class="logo d-flex align-items-center">
+                <div class="icon fa-xl me-3">
+                    <span><i class="fa-solid fa-utensils"></i></span>
+                </div>
+                <div class="caption mt-3">
+                    <h4 class="mb-0">What's For Dinner</h4>
+                    <p>Your daily meal inspiration</p>
+                </div>
+            </div>
+            </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-4 align-items-center">
+            <li class="nav-item">
+                <span><i class="fa-regular fa-bookmark"></i></span>
+            </li>
+            <li class="nav-item">
+                <span><i class="fa-solid fa-clock-rotate-left"></i></span>
+            </li>
+            <li class="nav-item">
+                <span><i class="fa-solid fa-gear"></i></span>
+            </li>
+            <li class="nav-item">
+                <img src="./images/logo.jpg" alt="logo"/>
+            </li>
+        </ul>
+            </div>
+        </div>
+</nav>
+<main>
+    <section id="hero">
+        <div class="container">
+            <div class="row align-items-start">
+            <div class="col-lg-5">
+                <div class="img-holder mt-5" id="imgSection"> 
+                </div>
+            </div>
+            <div class="col-lg-7">
+                <div class="content px-4">
+                    <div id="infoSection">
+                    </div>
+                    <ul class="nav nav-tabs" id="myTab" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="ingredients-tab" data-bs-toggle="tab" data-bs-target="#ingredients-tab-pane" type="button" role="tab" aria-controls="ingredients-tab-pane" aria-selected="true"> <i class="fa-solid fa-list"></i>
+                    Ingredients</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="instructions-tab" data-bs-toggle="tab" data-bs-target="#instructions-tab-pane" type="button" role="tab" aria-controls="instructions-tab-pane" aria-selected="false"> <i class="fa-solid fa-book-open"></i>
+                    Instructions</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="nutrition-tab" data-bs-toggle="tab" data-bs-target="#nutrition-tab-pane" type="button" role="tab" aria-controls="nutrition-tab-pane" aria-selected="false"> <i class="fa-solid fa-chart-pie"></i>
+                    Nutrition</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="chef-tab" data-bs-toggle="tab" data-bs-target="#chef-tab-pane" type="button" role="tab" aria-controls="chef-tab-pane" aria-selected="false"> <i class="fa-solid fa-lightbulb"></i>
+                    Chef's Tips</button>
+                        </li>
+                    </ul>
+                    <div class="tab-content" id="myTabContent">
+                    <div class="tab-pane fade show active" id="ingredients-tab-pane" role="tabpanel" aria-labelledby="ingredients-tab" tabindex="0">
+                        <ul class="ingredient-content  d-flex align-items-center mt-3 mb-2"  id="ingredientsList"></ul> </div>
+
+                        <div class="tab-pane fade" id="instructions-tab-pane" role="tabpanel" aria-labelledby="instructions-tab" tabindex="1">
+                            <ul class="instruction-content d-flex align-items-center mb-2 mt-3" id="instructionsList"></ul>
+                        </div>
+                        
+                    </div>
+                    <div class="tab-pane fade" id="nutrition-tab-pane" role="tabpanel" aria-labelledby="nutrition-tab" tabindex="2">
+                    <div class="container mt-4" id="nutritionGrid">
+                        <div class="row g-3"> 
+                        </div>
+                    </div>
+                    </div>
+                    <div class="tab-pane fade" id="chef-tab-pane" role="tabpanel" aria-labelledby="chef-tab" tabindex="3">
+                        <div class="tips-container d-flex flex-column">
+                            <div id="tipsList">
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+                    
+                    <button class="btn-try mt-4 mb-5" onclick="generateRandomIndex()"><i class="fa-solid fa-rotate"></i> Try Another Recipe</button>
+            </div>
+            </div>
+        </div>
+    </section>
+</main>
+    
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>   -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner?</title>
+    <link href="https://fonts.googleapis.com/css2?family=Exo:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <nav id="navbar" class="sticky-top navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container">
+            <a href="#">
+                <div class="logo d-flex align-items-center">
+                    <div class="icon fa-xl me-3">
+                        <span><i class="fa-solid fa-utensils"></i></span>
+                    </div>
+                    <div class="caption mt-3">
+                        <h4 class="mb-0">What's For Dinner</h4>
+                        <p>Your daily meal inspiration</p>
+                    </div>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-4 align-items-center">
+                    <li class="nav-item">
+                        <span><i class="fa-regular fa-bookmark"></i></span>
+                    </li>
+                    <li class="nav-item">
+                        <span><i class="fa-solid fa-clock-rotate-left"></i></span>
+                    </li>
+                    <li class="nav-item">
+                        <span><i class="fa-solid fa-gear"></i></span>
+                    </li>
+                    <li class="nav-item">
+                        <img src="./images/logo.jpg" alt="logo"/>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero" class="d-flex align-items-center">
+            <div class="container">
+                <div class="row align-items-start">
+                    
+                    <div class="col-lg-5">
+                        <div class="img-holder mt-5" id="imgSection"> 
+                            </div>
+                    </div>
+                    
+                    <div class="col-lg-7">
+                        <div class="content px-4 py-4 mt-5">
+                            
+                            <div id="infoSection">
+                                </div>
+                            
+                            <ul class="nav nav-tabs mb-3" id="myTab" role="tablist">
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link active" id="ingredients-tab" data-bs-toggle="tab" data-bs-target="#ingredients-tab-pane" type="button" role="tab"><i class="fa-solid fa-list"></i>Ingredients</button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link" id="instructions-tab" data-bs-toggle="tab" data-bs-target="#instructions-tab-pane" type="button" role="tab"><i class="fa-solid fa-book-open"></i>Instructions</button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link" id="nutrition-tab" data-bs-toggle="tab" data-bs-target="#nutrition-tab-pane" type="button" role="tab"><i class="fa-solid fa-chart-pie"></i>Nutrition</button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link" id="chef-tab" data-bs-toggle="tab" data-bs-target="#chef-tab-pane" type="button" role="tab"><i class="fa-solid fa-lightbulb"></i>Chef's Tips</button>
+                                </li>
+                            </ul>
+                            
+                            <div class="tab-content" id="myTabContent">
+                                
+                                <div class="tab-pane fade show active" id="ingredients-tab-pane" role="tabpanel" aria-labelledby="ingredients-tab" tabindex="0">
+                                    <ul class=" d-flex flex-column gap-3 mt-3 mb-2" id="ingredientsList"></ul> 
+                                </div>
+
+                                <div class="tab-pane fade" id="instructions-tab-pane" role="tabpanel" aria-labelledby="instructions-tab" tabindex="0">
+                                    <ul class="instruction-content d-flex flex-column gap-3 mb-2 mt-3" id="instructionsList"></ul>
+                                </div>
+                                
+                                <div class="tab-pane fade" id="nutrition-tab-pane" role="tabpanel" aria-labelledby="nutrition-tab" tabindex="2">
+                                    <div class="container mt-4" id="nutritionGrid">
+                                    </div>
+                                </div>
+
+                                <div class="tab-pane fade" id="chef-tab-pane" role="tabpanel" aria-labelledby="chef-tab" tabindex="0">
+                                    <div class="tips-container d-flex flex-column mt-3" id="tipsList">
+                                        </div>
+                                </div>
+                                
+                            </div> <button class="btn-try mt-4 mb-3" onclick="generateRandomIndex()"><i class="fa-solid fa-rotate"></i> Try Another Recipe</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>
